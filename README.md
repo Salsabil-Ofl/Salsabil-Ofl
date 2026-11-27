@@ -185,7 +185,9 @@ I’m **Salsabil Ibrahim Elsayed**, an Information Technology student at **Borg 
 
 <sub>BUILDING IN PUBLIC — ONE CONTRIBUTION AT A TIME</sub>
 
-GitHub’s native contribution graph is shown below this README. I’m keeping this section tied to the account’s real activity rather than copying another profile’s stats or streaks.
+GitHub’s native contribution graph remains below this README and continues to reflect real account activity. The animation below is a separate decorative illustration; its hearts are **not live contribution data**. A README cannot change GitHub’s native graph or interface colors.
+
+<p align="center"><img src="./assets/hearts.gif" alt="A custom purple animation drawing pixel hearts on a contribution-style grid; decorative, not live GitHub contribution data" width="100%"></p>
 
 ---
 
