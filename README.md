@@ -185,9 +185,9 @@ I’m **Salsabil Ibrahim Elsayed**, an Information Technology student at **Borg 
 
 <sub>BUILDING IN PUBLIC — ONE CONTRIBUTION AT A TIME</sub>
 
-GitHub’s native contribution graph remains below this README and continues to reflect real account activity. The animation below is a separate decorative illustration; its hearts are **not live contribution data**. A README cannot change GitHub’s native graph or interface colors.
+GitHub’s native contribution graph remains below this README and continues to reflect real account activity. The violet-wave animation below is a separate decorative illustration, not live or genuine contribution data. A README cannot change GitHub’s native graph or interface colors.
 
-<p align="center"><img src="./assets/hearts.gif" alt="A custom purple animation drawing pixel hearts on a contribution-style grid; decorative, not live GitHub contribution data" width="100%"></p>
+<p align="center"><img src="./assets/activity-wave.gif" alt="A custom lavender diagonal wave and plum horizontal wave across a contribution-style grid; decorative, not live GitHub contribution data" width="100%"></p>
 
 ---
 
